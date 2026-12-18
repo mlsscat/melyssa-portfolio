@@ -1,3 +1,4 @@
+
 # Portfólio — Melyssa Reis
 
 Portfólio digital pessoal desenvolvido como projeto final da disciplina de **Projeto Integrador II** do curso **Técnico em Desenvolvimento de Sistemas**.
@@ -20,11 +21,12 @@ O portfólio é dividido em páginas separadas:
 
 | Página | Conteúdo |
 |---|---|
-| `index.html` | Home — apresentação, card de perfil e links |
+| `index.html` | Home — apresentação, identidade técnica e links |
 | `sobre.html` | Trajetória e linha do tempo |
 | `habilidades.html` | Competências técnicas e soft skills |
+| `formacao.html` | Formação acadêmica e idiomas |
 | `projetos.html` | TechPath e exercícios de lógica em Java |
-| `pdi.html` | Plano de Desenvolvimento Individual |
+| `pdi.html` | Objetivos (Plano de Desenvolvimento Individual) |
 | `contato.html` | Formas de contato |
 
 ---
@@ -57,4 +59,4 @@ A documentação exigida pela disciplina (planejamento, referências, decisões 
 **Melyssa Reis**  
 Técnico em Desenvolvimento de Sistemas
 
-[GitHub](https://github.com/mlsscat) · [LinkedIn](http://www.linkedin.com/in/melyssa-reis) · [Email](mailto:melyssareis03@gmail.com)
+[GitHub](https://github.com/mlsscat) · [LinkedIn](https://www.linkedin.com/in/) · [Email](mailto:seu-email@exemplo.com)

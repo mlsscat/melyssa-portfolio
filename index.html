@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Melyssa Reis — Portfólio | Técnico em Desenvolvimento de Sistemas</title>
-  <meta name="description" content="Portfólio de Melyssa Reis, estudante de Técnico em Desenvolvimento de Sistemas. Trajetória, habilidades, projetos, PDI e contato.">
+  <meta name="description" content="Portfólio de Melyssa Reis, estudante de Técnico em Desenvolvimento de Sistemas. Trajetória, habilidades, projetos, objetivos (PDI) e contato.">
   <meta name="author" content="Melyssa Reis">
   <meta name="theme-color" content="#4B101E">
 
@@ -33,7 +33,7 @@
           <li><a href="sobre.html">Sobre</a></li>
           <li><a href="habilidades.html">Habilidades</a></li>
           <li><a href="projetos.html">Projetos</a></li>
-          <li><a href="pdi.html">PDI</a></li>
+          <li><a href="pdi.html">Objetivos</a></li>
           <li><a href="contato.html">Contato</a></li>
         </ul>
       </nav>
@@ -45,26 +45,58 @@
     <!-- ============ HERO ============ -->
     <section class="home-hero" aria-labelledby="hero-titulo">
       <div class="container home-hero__inner">
-        <div class="home-hero__photo">
-          <div class="hero__photo" id="heroPhoto">
-            <img src="assets/images/profile.jpg" alt="Foto de perfil de Melyssa Reis" width="210" height="210" id="profileImg">
-          </div>
-        </div>
-
         <div class="home-hero__text">
-          <p class="eyebrow">Portfólio · Técnico em Desenvolvimento de Sistemas</p>
-          <h1 class="home-hero__name" id="hero-titulo">Melyssa <em>Reis</em></h1>
+          <p class="eyebrow">Portfólio &amp; Objetivos</p>
+          <h1 class="home-hero__name" id="hero-titulo">Olá, eu sou <span class="destaque">Melyssa Reis</span></h1>
           <p class="home-hero__tagline">Menos de um ano na tecnologia, construindo projetos reais e aprendendo em público.</p>
           <p class="home-hero__stack">Java · HTML · CSS · JavaScript · Git/GitHub</p>
+          <p class="home-hero__intro">Busco meu primeiro estágio na área para transformar o que estudo em soluções úteis, com código limpo e curiosidade constante.</p>
 
           <div class="hero__actions">
-            <a class="btn btn--primary" href="projetos.html">
-              Ver projetos
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            <a class="btn btn--primary" href="https://github.com/mlsscat" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              GitHub
             </a>
-            <a class="btn btn--ghost" href="contato.html">Entrar em contato</a>
+            <a class="btn btn--ghost" href="https://www.linkedin.com/in/melyssa-reis" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              LinkedIn
+            </a>
           </div>
         </div>
+
+        <aside class="home-hero__identity" aria-label="Identidade técnica">
+          <div class="code-card code-card--compact">
+            <div class="code-card__bar" aria-hidden="true">
+              <span></span><span></span><span></span>
+              <p>perfil.sql</p>
+            </div>
+
+            <div class="profile-mini">
+              <div class="hero__photo hero__photo--mini" id="heroPhoto">
+                <img src="assets/images/profile.jpg" alt="Foto de perfil de Melyssa Reis" width="52" height="52" id="profileImg">
+              </div>
+              <div class="profile-mini__text">
+                <p class="profile-mini__name">Melyssa Reis</p>
+                <p class="profile-mini__status">em formação · projetos públicos</p>
+              </div>
+            </div>
+
+            <pre class="code-card__body"><code><span class="c-keyword">SELECT</span> nome, curso, foco, status
+<span class="c-keyword">FROM</span> perfil
+<span class="c-keyword">WHERE</span> disponivel = <span class="c-string">'estágio em desenvolvimento'</span>
+  <span class="c-keyword">AND</span> area <span class="c-op">IN</span> (<span class="c-string">'web'</span>, <span class="c-string">'backend'</span>);</code></pre>
+          </div>
+
+          <div class="result-card result-card--compact" aria-label="Resultado da consulta">
+            <p class="result-card__label">1 linha retornada</p>
+            <dl class="result-list">
+              <div><dt>nome</dt><dd>Melyssa Reis</dd></div>
+              <div><dt>curso</dt><dd>Técnico em Desenvolvimento de Sistemas</dd></div>
+              <div><dt>foco</dt><dd>Desenvolvimento Web &amp; Lógica (Java)</dd></div>
+              <div><dt>status</dt><dd>Em formação — construindo projetos públicos</dd></div>
+            </dl>
+          </div>
+        </aside>
       </div>
     </section>
 
@@ -89,7 +121,7 @@
             </div>
             <div>
               <dt>Buscando</dt>
-              <dd>Primeiro estágio / evolução técnica</dd>
+              <dd>evolução técnica</dd>
             </div>
           </dl>
         </div>
@@ -138,10 +170,10 @@
 
           <a class="card overview-card" href="pdi.html">
             <span class="overview-card__num">04</span>
-            <h3>PDI</h3>
+            <h3>Objetivos</h3>
             <p>Onde estou, aonde quero chegar e as metas de curto e médio prazo para chegar lá.</p>
             <span class="link-arrow">
-              Ler meu PDI
+              Ver objetivos
               <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </span>
           </a>
@@ -155,7 +187,7 @@
         <div class="cta-band">
           <div>
             <p class="eyebrow">Contato</p>
-            <h2 id="cta-titulo">Vamos conversar?</h2>
+            <h2 id="cta-titulo">Fale Comigo</h2>
             <p>Quer falar sobre estágio, projetos ou trocar ideias na área de tecnologia? Fale comigo.</p>
           </div>
           <a class="btn btn--primary" href="contato.html">
@@ -180,12 +212,12 @@
           <li><a href="sobre.html">Sobre</a></li>
           <li><a href="habilidades.html">Habilidades</a></li>
           <li><a href="projetos.html">Projetos</a></li>
-          <li><a href="pdi.html">PDI</a></li>
+          <li><a href="pdi.html">Objetivos</a></li>
           <li><a href="contato.html">Contato</a></li>
         </ul>
       </nav>
 
-      <p class="site-footer__copy">© <span data-year>2026</span> Melyssa Reis. Feito com HTML, CSS e JavaScript.</p>
+      <p class="site-footer__copy">© <span data-year>2026</span> Melyssa Reis.</p>
     </div>
   </footer>
 
