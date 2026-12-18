@@ -1,0 +1,85 @@
+# Portfólio — Melyssa Reis
+
+Portfólio digital pessoal desenvolvido como projeto final da disciplina de **Projeto Integrador II** do curso **Técnico em Desenvolvimento de Sistemas**.
+
+> Menos de um ano em tech, construindo projetos reais e aprendendo em público.
+
+---
+
+## Sobre
+
+<<<<<<< HEAD
+Este portfólio reúne minha trajetória, habilidades, projetos e objetivos (PDI) de forma organizada e visualmente coerente. Mais do que uma entrega acadêmica, é um espaço que pretendo manter vivo após a formatura — para candidaturas a estágio, conexões profissionais e registro da minha evolução.
+
+Construído com **HTML, CSS e JavaScript puros**, sem frameworks, com identidade visual em tons de **bordô/vinho escuro**.
+=======
+Este portfólio reúne apresentação pessoal, habilidades, projetos, objetivos (PDI — Plano de Desenvolvimento Individual) e contato-
+
+<<<<<<< HEAD
+## Estrutura do site
+
+O portfólio é dividido em páginas separadas:
+=======
+- `index.html` — página inicial com apresentação, foco atual e atalhos para o restante do site.
+- `sobre.html` — trajetória, linha do tempo e status atual.
+- `habilidades.html` — linguagens, ferramentas e soft skills com níveis honestos.
+- `projetos.html` — TechPath (em andamento) e exercícios de lógica em Java (concluído).
+- `pdi.html` — **Objetivos** (Plano de Desenvolvimento Individual — PDI) e metas de curto e médio prazo. O nome do arquivo foi mantido para preservar os links já publicados.
+- `contato.html` — canais de contato por e-mail, GitHub e LinkedIn.
+
+## Links
+
+- GitHub: https://github.com/mlsscat
+- LinkedIn: https://www.linkedin.com/in/melyssa-reis
+- Repositório do portfólio: https://github.com/mlsscat/melyssa-portfolio
+- Site publicado: https://mlsscat.github.io/melyssa-portfolio/
+
+## Estrutura
+>>>>>>> feat: identidade tecnica, formacao e ajustes de layout
+
+| Página | Conteúdo |
+|---|---|
+| `index.html` | Home — apresentação, card de perfil e links |
+| `sobre.html` | Trajetória e linha do tempo |
+| `habilidades.html` | Competências técnicas e soft skills |
+| `projetos.html` | TechPath e exercícios de lógica em Java |
+| `pdi.html` | Plano de Desenvolvimento Individual |
+| `contato.html` | Formas de contato |
+
+---
+
+## Tecnologias
+
+- HTML5 semântico
+- CSS3 (custom properties, mobile-first, animações com `@keyframes`)
+- JavaScript vanilla (menu mobile, scroll suave, botão voltar ao topo)
+- Google Fonts (Playfair Display + Inter)
+
+<<<<<<< HEAD
+---
+=======
+- Adicione a foto de perfil em `assets/images/profile.jpg`.
+- Confirme o e-mail de contato em `contato.html`.
+- Os repositórios de TechPath e Exercícios em Java já estão linkados em `projetos.html`.
+>>>>>>> feat: identidade tecnica, formacao e ajustes de layout
+
+## Documentação do Processo
+
+A documentação exigida pela disciplina (planejamento, referências, decisões de design, alterações, dificuldades e evolução) está disponível em:
+
+📄 [`docs/documentacao.md`](docs/documentacao.md)
+
+---
+
+## Status
+
+**Em desenvolvimento** — entrega prevista: **23/12**.
+
+---
+
+## Autora
+
+**Melyssa Reis**  
+Técnico em Desenvolvimento de Sistemas
+
+[GitHub](https://github.com/mlsscat) · [LinkedIn](http://www.linkedin.com/in/melyssa-reis) · [Email](mailto:melyssareis03@gmail.com)
