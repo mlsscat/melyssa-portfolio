@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projetos — Melyssa Reis | Portfólio</title>
+  <meta name="description" content="Projetos de Melyssa Reis: TechPath, plataforma de trilhas de estudo em desenvolvimento, e exercícios de lógica e programação em Java.">
+  <meta name="author" content="Melyssa Reis">
+  <meta name="theme-color" content="#4B101E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Melyssa Reis — Início">Melyssa<span class="brand__dot" aria-hidden="true">.</span></a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="menuPrincipal">
+        <span class="nav-toggle__icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+
+      <nav class="site-nav" id="menuPrincipal" aria-label="Navegação principal">
+        <ul class="site-nav__list">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="habilidades.html">Habilidades</a></li>
+          <li><a href="projetos.html" aria-current="page">Projetos</a></li>
+          <li><a href="pdi.html">PDI</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <section class="page-hero" aria-labelledby="pagina-titulo">
+      <div class="container">
+        <p class="eyebrow">03 · Projetos</p>
+        <h1 id="pagina-titulo">Projetos</h1>
+        <p class="page-hero__lead">Dois projetos que traduzem o que estou aprendendo: um em construção e outro concluído.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Lista de projetos">
+      <div class="container">
+        <div class="projects">
+
+          <!-- TechPath -->
+          <article class="card project">
+            <div class="project__top">
+              <h3>TechPath</h3>
+              <span class="badge badge--progress">Em andamento</span>
+            </div>
+            <p class="project__desc">Plataforma para organizar trilhas de estudo e acompanhar progresso em tecnologia.</p>
+            <ul class="tags" aria-label="Tecnologias">
+              <li class="tag tag--neutral">HTML</li>
+              <li class="tag tag--neutral">CSS</li>
+              <li class="tag tag--neutral">JavaScript</li>
+              <li class="tag tag--ghost">em desenvolvimento</li>
+            </ul>
+            <p class="project__learned"><strong>O que aprendi:</strong> estruturar um projeto do zero e pensar na experiência do usuário antes de codar.</p>
+            <span class="link-arrow is-disabled" aria-disabled="true">
+              Repositório em breve
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+            </span>
+          </article>
+
+          <!-- Fundamentos -->
+          <article class="card project">
+            <div class="project__top">
+              <h3>Fundamentos de Lógica e Programação <span class="project__lang">(Java)</span></h3>
+              <span class="badge badge--done">Concluído</span>
+            </div>
+            <p class="project__desc">Coletânea de exercícios de lógica resolvidos em Java durante as aulas: estruturas condicionais, laços, vetores e métodos.</p>
+            <ul class="examples" aria-label="Exemplos de exercícios">
+              <li>Média de notas com condicionais</li>
+              <li>Tabuada com laços de repetição</li>
+              <li>Busca de valores em vetor</li>
+              <li>Verificador de número primo (método)</li>
+            </ul>
+            <ul class="tags" aria-label="Tecnologias">
+              <li class="tag tag--neutral">Java</li>
+            </ul>
+            <p class="project__learned"><strong>O que aprendi:</strong> decompor problemas e testar hipóteses antes de escrever código.</p>
+            <span class="link-arrow is-disabled" aria-disabled="true">
+              Repositório em breve
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+            </span>
+          </article>
+
+        </div>
+
+        <div class="callout">
+          <h2>Próximo passo</h2>
+          <p>O TechPath está em construção e os repositórios serão publicados em breve. Enquanto isso, acompanho a evolução das metas na página do PDI.</p>
+          <a class="link-arrow" href="pdi.html">
+            Ver meu PDI
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <a class="brand brand--footer" href="index.html" aria-label="Melyssa Reis — Início">Melyssa<span class="brand__dot" aria-hidden="true">.</span></a>
+        <p>Portfólio pessoal · Técnico em Desenvolvimento de Sistemas</p>
+      </div>
+
+      <nav aria-label="Links do rodapé">
+        <ul class="footer-links">
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="habilidades.html">Habilidades</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="pdi.html">PDI</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+
+      <p class="site-footer__copy">© <span data-year>2026</span> Melyssa Reis. Feito com HTML, CSS e JavaScript.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Voltar ao topo" hidden>
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+  </button>
+
+</body>
+</html>

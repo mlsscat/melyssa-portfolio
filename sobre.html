@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre — Melyssa Reis | Portfólio</title>
+  <meta name="description" content="Conheça a trajetória de Melyssa Reis no curso Técnico em Desenvolvimento de Sistemas, sua linha do tempo e seu status atual.">
+  <meta name="author" content="Melyssa Reis">
+  <meta name="theme-color" content="#4B101E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Melyssa Reis — Início">Melyssa<span class="brand__dot" aria-hidden="true">.</span></a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="menuPrincipal">
+        <span class="nav-toggle__icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+
+      <nav class="site-nav" id="menuPrincipal" aria-label="Navegação principal">
+        <ul class="site-nav__list">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="sobre.html" aria-current="page">Sobre</a></li>
+          <li><a href="habilidades.html">Habilidades</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="pdi.html">PDI</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <section class="page-hero" aria-labelledby="pagina-titulo">
+      <div class="container">
+        <p class="eyebrow">01 · Sobre</p>
+        <h1 id="pagina-titulo">Sobre / Trajetória</h1>
+        <p class="page-hero__lead">Um pouco de quem eu sou, como cheguei à programação e o que estou buscando agora.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Trajetória e status atual">
+      <div class="container about-layout">
+        <div class="about-main">
+          <p class="about__text">
+            Entrei no curso Técnico em Desenvolvimento de Sistemas há menos de um ano e, desde então, venho transformando o que aprendo em sala em código de verdade: lógica em Java, páginas com HTML, CSS e JavaScript e versionamento com Git. Acredito em construir em público: cada projeto publicado é uma chance de receber feedback, errar cedo e evoluir mais rápido.
+          </p>
+
+          <h2 class="subhead">Linha do tempo</h2>
+          <ol class="timeline">
+            <li class="timeline__item is-done">
+              <span class="timeline__dot" aria-hidden="true"></span>
+              <div>
+                <h3>Início no curso</h3>
+                <p>Primeiro contato com lógica de programação e o mundo do desenvolvimento.</p>
+              </div>
+            </li>
+            <li class="timeline__item is-done">
+              <span class="timeline__dot" aria-hidden="true"></span>
+              <div>
+                <h3>Primeiros exercícios em Java</h3>
+                <p>Condicionais, laços, vetores e métodos nas aulas.</p>
+              </div>
+            </li>
+            <li class="timeline__item is-current">
+              <span class="timeline__dot" aria-hidden="true"></span>
+              <div>
+                <h3>TechPath em construção</h3>
+                <p>Meu projeto principal, feito do zero com HTML, CSS e JavaScript.</p>
+              </div>
+            </li>
+            <li class="timeline__item">
+              <span class="timeline__dot" aria-hidden="true"></span>
+              <div>
+                <h3>Portfólio publicado</h3>
+                <p>Este site no ar, pronto para candidaturas e conexões.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <aside class="status-card" aria-label="Status atual">
+          <h2 class="subhead">Status atual</h2>
+          <dl class="status-list">
+            <div>
+              <dt>Estudando</dt>
+              <dd>Técnico em Desenvolvimento de Sistemas</dd>
+            </div>
+            <div>
+              <dt>Construindo</dt>
+              <dd>TechPath</dd>
+            </div>
+            <div>
+              <dt>Buscando</dt>
+              <dd>Primeiro estágio / evolução técnica</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <a class="brand brand--footer" href="index.html" aria-label="Melyssa Reis — Início">Melyssa<span class="brand__dot" aria-hidden="true">.</span></a>
+        <p>Portfólio pessoal · Técnico em Desenvolvimento de Sistemas</p>
+      </div>
+
+      <nav aria-label="Links do rodapé">
+        <ul class="footer-links">
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="habilidades.html">Habilidades</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="pdi.html">PDI</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+
+      <p class="site-footer__copy">© <span data-year>2026</span> Melyssa Reis. Feito com HTML, CSS e JavaScript.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Voltar ao topo" hidden>
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+  </button>
+
+</body>
+</html>
