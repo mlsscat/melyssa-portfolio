@@ -1,64 +1,60 @@
 # Portfólio — Melyssa Reis
 
-Portfólio digital pessoal desenvolvido como projeto final da disciplina de Projeto Integrador II do curso Técnico em Desenvolvimento de Sistemas.
+Portfólio digital pessoal desenvolvido como projeto final da disciplina de **Projeto Integrador II** do curso **Técnico em Desenvolvimento de Sistemas**.
+
+> Menos de um ano em tech, construindo projetos reais e aprendendo em público.
+
+---
 
 ## Sobre
 
-Este portfólio reúne apresentação pessoal, habilidades, projetos, objetivos (PDI) e contato. Foi construído com HTML, CSS e JavaScript puros, com identidade visual em tons de bordô/vermelho escuro, tipografia serifada nos títulos e layout responsivo mobile-first.
+Este portfólio reúne minha trajetória, habilidades, projetos e objetivos (PDI) de forma organizada e visualmente coerente. Mais do que uma entrega acadêmica, é um espaço que pretendo manter vivo após a formatura — para candidaturas a estágio, conexões profissionais e registro da minha evolução.
 
-## Páginas
+Construído com **HTML, CSS e JavaScript puros**, sem frameworks, com identidade visual em tons de **bordô/vinho escuro**.
 
-- `index.html` — página inicial com apresentação, foco atual e atalhos para o restante do site.
-- `sobre.html` — trajetória, linha do tempo e status atual.
-- `habilidades.html` — linguagens, ferramentas e soft skills com níveis honestos.
-- `projetos.html` — TechPath (em andamento) e exercícios de lógica em Java (concluído).
-- `pdi.html` — Plano de Desenvolvimento Individual e metas de curto e médio prazo.
-- `contato.html` — canais de contato por e-mail, GitHub e LinkedIn.
+---
 
-## Estrutura
+## Estrutura do site
 
-```text
-portfolio/
-├── index.html
-├── sobre.html
-├── habilidades.html
-├── projetos.html
-├── pdi.html
-├── contato.html
-├── css/style.css
-├── js/script.js
-├── assets/images/        (adicionar profile.jpg aqui)
-└── docs/documentacao.md  (entrega separada)
-```
+O portfólio é dividido em páginas separadas:
 
-## Recursos
+| Página | Conteúdo |
+|---|---|
+| `index.html` | Home — apresentação, card de perfil e links |
+| `sobre.html` | Trajetória e linha do tempo |
+| `habilidades.html` | Competências técnicas e soft skills |
+| `projetos.html` | TechPath e exercícios de lógica em Java |
+| `pdi.html` | Plano de Desenvolvimento Individual |
+| `contato.html` | Formas de contato |
 
-- Layout responsivo mobile-first com breakpoints em 640px, 768px e 1024px.
-- Menu de navegação acessível no mobile (fecha com Esc, clique fora ou ao selecionar um link).
-- Foto de perfil com fallback para a inicial "M" enquanto `assets/images/profile.jpg` não estiver disponível.
-- Links com foco visível, link para pular ao conteúdo e suporte a `prefers-reduced-motion`.
-- JavaScript sem dependências: menu mobile, fallback da foto, rolagem suave, ano do rodapé e botão "voltar ao topo".
+---
 
-## Personalização
+## Tecnologias
 
-- Adicione a foto de perfil em `assets/images/profile.jpg`.
-- Substitua os campos entre colchetes em `contato.html` pelo e-mail, GitHub e LinkedIn reais.
-- Atualize os links dos repositórios em `projetos.html` quando estiverem publicados.
+- HTML5 semântico
+- CSS3 (custom properties, mobile-first, animações com `@keyframes`)
+- JavaScript vanilla (menu mobile, scroll suave, botão voltar ao topo)
+- Google Fonts (Playfair Display + Inter)
 
-## Como visualizar
+---
 
-Abra o arquivo `index.html` no navegador ou sirva a pasta com um servidor local, por exemplo:
+## Documentação do Processo
 
-```bash
-python3 -m http.server 8000
-```
+A documentação exigida pela disciplina (planejamento, referências, decisões de design, alterações, dificuldades e evolução) está disponível em:
 
-Depois acesse `http://localhost:8000`.
+📄 [`docs/documentacao.md`](docs/documentacao.md)
+
+---
 
 ## Status
 
-Em desenvolvimento — entrega prevista: 23/12.
+**Em desenvolvimento** — entrega prevista: **23/12**.
+
+---
 
 ## Autora
 
-Melyssa Reis
+**Melyssa Reis**  
+Técnico em Desenvolvimento de Sistemas
+
+[GitHub](https://github.com/mlsscat) · [LinkedIn](http://www.linkedin.com/in/melyssa-reis) · [Email](mailto:melyssareis03@gmail.com)
